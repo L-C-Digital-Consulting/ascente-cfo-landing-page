@@ -1,0 +1,125 @@
+{
+  "_nota": "Fuente única del SEO. La usa React (setPageSEO y textos del Diagnóstico) y scripts/prerender-seo.mjs, que escribe estos datos en el HTML de cada ruta para que buscadores y asistentes de IA lean la página sin ejecutar JavaScript. Si cambias un texto aquí, cambia en los dos sitios.",
+  "empresa": {
+    "nombre": "L&C CFO",
+    "razon_social": "L&C Digital & Consulting, S.L.",
+    "nif": "B22652069",
+    "url": "https://lccfo.es/",
+    "logo": "https://lccfo.es/logo-lc-negro.png",
+    "email": "legal@lycconsulting.com",
+    "direccion": {
+      "calle": "Calle del Poeta Joan Maragall 23",
+      "cp": "28020",
+      "ciudad": "Madrid",
+      "pais": "ES"
+    },
+    "director": "Miguel Ángel López Sainz",
+    "linkedin": "https://www.linkedin.com/company/lc-cfo",
+    "descripcion": "Dirección financiera externa para pymes españolas: diagnóstico financiero, tesorería, rentabilidad, presupuesto y control de gestión, sin un director financiero en plantilla. Trabajamos en remoto para toda España, con base en Madrid."
+  },
+  "paginas": [
+    {
+      "ruta": "/",
+      "title": "L&C CFO® — Dirección Financiera Externa",
+      "description": "Dirección financiera externa para PYMEs. Analizamos tu caja, tus cobros y tus márgenes cada mes para que decidas con datos, sin un director financiero interno.",
+      "h1": "Dirección financiera externa para pymes"
+    },
+    {
+      "ruta": "/diagnostico-financiero-pyme",
+      "title": "Diagnóstico financiero para pymes en 48 horas | L&C CFO®",
+      "description": "Diagnóstico financiero de tu empresa en 48 horas: rentabilidad, caja, deuda y comparación con tu sector, con una sesión de 45 minutos con un Director Financiero senior. 297 € + IVA.",
+      "h1": "Diagnóstico financiero para pymes: sabe en 48 horas si tu empresa gana dinero de verdad"
+    },
+    {
+      "ruta": "/direccion-financiera-mensual",
+      "title": "Dirección Financiera Mensual® | L&C CFO®",
+      "description": "Dirección Financiera Mensual® para PYMEs: analizamos tu empresa, proyectamos tu caja a 12 meses y decidimos contigo cada mes. Sin estructura interna, sin permanencia.",
+      "h1": "Dirección Financiera Mensual®"
+    },
+    {
+      "ruta": "/direccion-financiera-hosteleria",
+      "title": "Dirección financiera para hostelería: por qué tu restaurante factura y no gana | L&C CFO®",
+      "description": "Tu restaurante factura pero a fin de mes no queda nada. Te ayudamos a controlar el género, el personal y la caja, mes a mes, con la Metodología L&C CFO® Restauración.",
+      "h1": "Dirección financiera para hostelería y restauración"
+    },
+    {
+      "ruta": "/direccion-financiera-construccion",
+      "title": "Dirección financiera para constructoras y empresas de reformas | L&C CFO®",
+      "description": "Ejecutas la obra desde el primer día pero cobras al final. Te ayudamos a controlar la caja por proyecto, las subcontratas y los materiales, mes a mes.",
+      "h1": "Dirección financiera para constructoras y empresas de reformas"
+    },
+    {
+      "ruta": "/direccion-financiera-servicios-profesionales",
+      "title": "Dirección financiera para despachos y gestorías | L&C CFO®",
+      "description": "Llevas las finanzas de tus clientes al día pero no sabes qué margen tiene cada línea de tu despacho. Te ayudamos a controlar cobros, rentabilidad por servicio y caja, mes a mes.",
+      "h1": "Dirección financiera para despachos y gestorías"
+    }
+  ],
+  "diagnostico": {
+    "nombre": "Diagnóstico de Claridad Financiera®",
+    "precio_base": 297,
+    "precio_iva_incluido": 359.37,
+    "intro": "Analizamos tus cuentas con más de 40 indicadores financieros, te comparamos con tu sector y en una sesión de 45 minutos te explicamos qué hacer en los próximos 90 días.",
+    "credencial": "Lo hace Miguel Ángel López Sainz: más de 20 años en finanzas y más de 15 como Director Financiero.",
+    "para_quien": "Para empresas que facturan entre 300.000 € y 15 millones de euros: construcción, hostelería y restauración, comercio, servicios e industria. Sin director financiero en plantilla, o con uno que no llega a mirar el conjunto. Trabajamos en remoto para toda España, con base en Madrid.",
+    "incluye": [
+      "Más de 40 indicadores financieros analizados en 6 áreas de análisis",
+      "8 indicadores críticos para decidir",
+      "Comparación con la media de tu sector",
+      "Informe interactivo y en PDF",
+      "Plan de acción a 30, 60 y 90 días",
+      "Sesión de 45 minutos con un Director Financiero senior",
+      "Entrega en 48 horas desde que la documentación está completa"
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto cuesta un diagnóstico financiero?",
+        "a": "El Diagnóstico de Claridad Financiera® cuesta 297 € + IVA (359,37 € IVA incluido). Incluye el análisis de más de 40 indicadores financieros, la comparación con la media de tu sector, el informe interactivo y en PDF, el plan de acción a 30, 60 y 90 días y una sesión de 45 minutos con un Director Financiero senior. Si después contratas la Dirección Financiera Mensual®, el Diagnóstico queda incluido."
+      },
+      {
+        "q": "¿Es una auditoría de cuentas?",
+        "a": "No. Es un diagnóstico de gestión económico-financiera: analiza tus cuentas para decirte dónde está tu empresa y qué hacer. No emite una opinión de auditoría ni sustituye a la auditoría de cuentas que exige la ley a algunas sociedades."
+      },
+      {
+        "q": "¿Trabajáis solo en Madrid?",
+        "a": "No. Trabajamos en remoto con empresas de toda España: la documentación se envía online y la sesión es por videollamada. Nuestra base está en Madrid."
+      },
+      {
+        "q": "¿En qué se diferencia de un diagnóstico gratuito?",
+        "a": "Un diagnóstico gratuito suele ser una primera conversación o un cuestionario. Aquí analizamos las cuentas reales de tu empresa de los dos últimos ejercicios, recibes un informe completo y revisas los resultados en una sesión con un Director Financiero senior."
+      },
+      {
+        "q": "¿Qué documentos necesito para el diagnóstico?",
+        "a": "Balance de Situación + Cuenta de PyG de los 2 últimos ejercicios cerrados (desglose mínimo 3 dígitos PGC), más una plantilla de costes y deuda que te facilitamos. Si usas Sage, A3, Holded, ContaSOL u otro ERP, puedes exportarlos directamente desde ahí — o pedirle a tu gestoría que te los envíe."
+      },
+      {
+        "q": "¿En cuánto tiempo recibo el informe?",
+        "a": "2 días hábiles desde que te confirmamos por email que la documentación está completa y correcta. Ese email es el punto de partida oficial. Recibirás el informe junto con el enlace para reservar la videollamada en el horario que mejor te venga."
+      },
+      {
+        "q": "¿Qué pasa en la sesión de 45 minutos?",
+        "a": "Es una videollamada con Miguel Ángel donde revisamos juntos el informe: los hallazgos más relevantes, el plan de acción priorizado a 30/60/90 días, y tus preguntas. No es una presentación — es una sesión de trabajo estratégico sobre los datos reales de tu empresa."
+      },
+      {
+        "q": "¿Mis datos son confidenciales?",
+        "a": "Sí. Estamos sujetos a RGPD y al deber de confidencialidad durante la vigencia del contrato y 5 años posteriores. Los datos no se comparten con terceros ni se usan para otros fines."
+      },
+      {
+        "q": "¿Cuál es la diferencia entre esto y lo que hace mi gestoría?",
+        "a": "Tu gestoría registra y declara. El Diagnóstico de Claridad Financiera interpreta: cuantifica los riesgos, detecta dónde se va el margen, compara con la media de tu sector y propone acciones concretas. Es análisis financiero estratégico, no contabilidad fiscal."
+      },
+      {
+        "q": "¿El diagnóstico es solo para empresas con problemas?",
+        "a": "No. Muchas empresas en crecimiento descubren que ese crecimiento consume más caja de la que genera, o que su margen real es menor de lo que creían. La claridad financiera es igual de valiosa cuando las cosas van bien: te permite crecer de forma sostenible."
+      },
+      {
+        "q": "¿Sirve si mi contabilidad no está del todo ordenada?",
+        "a": "El análisis requiere Balance de Situación y Cuenta de PyG de los 2 últimos ejercicios cerrados, con desglose mínimo de 3 dígitos PGC. Sin ese nivel de detalle, el diagnóstico no puede realizarse. Si tienes dudas sobre si tu documentación cumple los requisitos, consúltanos antes de contratar — te lo confirmamos en el momento."
+      },
+      {
+        "q": "¿Cuál es la diferencia entre los tres planes?",
+        "a": "El Diagnóstico Único (297 € + IVA) es un análisis puntual. El Plan Semestral (247 €/diagnóstico) incluye dos diagnósticos al año — uno por semestre. El Plan Trimestral (197 €/diagnóstico) incluye cuatro — uno por trimestre. Los tres incluyen exactamente lo mismo: informe completo HTML + PDF y sesión estratégica de 45 min."
+      }
+    ]
+  }
+}

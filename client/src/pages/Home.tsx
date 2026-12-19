@@ -9,6 +9,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { setPageSEO } from "@/lib/utils";
+import SEO from "@/seo/paginas.json";
 import { motion, useInView } from "framer-motion";
 import {
   FileText,
@@ -41,6 +42,7 @@ const VINTAGE_ACCOUNTING = "/img/vintage-accounting.jpg";
 const CFO_DASHBOARD_PRESENTATION = "/img/cfo-dashboard.webp";
 
 const TALLY_LINK = "https://tally.so/r/ZjGg0z";
+const SEO_DIAGNOSTICO = SEO.paginas.find((p) => p.ruta === "/diagnostico-financiero-pyme")!;
 const WHATSAPP_LINK = "https://wa.me/34635580883?text=Hola%2C%20me%20interesa%20el%20Diagn%C3%B3stico%20de%20Claridad%20Financiera%C2%AE%20y%20tengo%20una%20pregunta.";
 const WHATSAPP_LOGO = "/img/whatsapp.png";
 const LINKEDIN_URL = "https://www.linkedin.com/in/miguel-ángel-lópez-sainz-0bb25341";
@@ -141,12 +143,18 @@ function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6" style={{ fontFamily: "'DM Sans', sans-serif" }}>
-            Diagnóstico de<br />
-            <span className="text-[#C9A84C]">Claridad Financiera</span>
+          <p className="text-[#C9A84C] font-semibold text-sm sm:text-base tracking-widest uppercase mb-4">
+            Diagnóstico de Claridad Financiera®
+          </p>
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6" style={{ fontFamily: "'DM Sans', sans-serif" }}>
+            Diagnóstico financiero para pymes:<br />
+            <span className="text-[#C9A84C]">sabe en 48 horas si tu empresa gana dinero de verdad</span>
           </h1>
-          <p className="text-lg sm:text-xl text-white/80 max-w-2xl mx-auto mb-10 leading-relaxed">
-            Análisis financiero profesional para tu negocio. Descubre la situación real de tu empresa mediante un diagnóstico detallado y una sesión estratégica con un Director Financiero — en solo 48 horas.
+          <p className="text-lg sm:text-xl text-white/80 max-w-2xl mx-auto mb-4 leading-relaxed">
+            {SEO.diagnostico.intro}
+          </p>
+          <p className="text-sm sm:text-base text-white/60 max-w-2xl mx-auto mb-10">
+            {SEO.diagnostico.credencial}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
@@ -178,9 +186,9 @@ function StatsSection() {
     <section id="problema" className="bg-white py-20 lg:py-28">
       <AnimatedSection className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div variants={fadeUp} className="text-center mb-16">
-          <p className="text-[#C9A84C] font-semibold text-sm tracking-widest uppercase mb-3">Datos Alarmantes 2025</p>
+          <p className="text-[#C9A84C] font-semibold text-sm tracking-widest uppercase mb-3">Datos 2025</p>
           <h2 className="text-3xl sm:text-4xl font-bold text-[#C9A84C]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
-            Las pymes españolas están en riesgo
+            Facturar más no siempre significa ganar más
           </h2>
         </motion.div>
         <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
@@ -227,7 +235,7 @@ function StatsSection() {
         </div>
         <motion.div variants={fadeUp} className="mt-16 text-center max-w-3xl mx-auto">
           <p className="text-lg text-gray-700 leading-relaxed">
-            Sí estás en etapa de crecimiento o estás pasando por problemas financieros y operativos, <span className="font-bold text-[#C9A84C]">es igual de importante realizar el Diagnóstico de Claridad Financiera</span>. Si no quieres terminar así.
+            Tanto si tu empresa está creciendo como si atraviesa problemas financieros u operativos, <span className="font-bold text-[#C9A84C]">el Diagnóstico de Claridad Financiera te dice con tus números dónde estás</span> y qué hacer a continuación.
           </p>
         </motion.div>
       </AnimatedSection>
@@ -249,10 +257,10 @@ function RootProblemSection() {
         <motion.div variants={fadeUp} className="grid lg:grid-cols-5 gap-10 items-center">
           <div className="lg:col-span-3 space-y-6">
             <p className="text-lg text-gray-700 leading-relaxed">
-              La raíz del problema es que casi ninguna empresa mide sus ratios financieros, y no tienen claridad real del estado en que se encuentra su negocio. Están vendiendo más, pero con márgenes asfixiados, falta de liquidez y morosidad creciente, no obtienen beneficios y se dispara el número de concursos.
+              La raíz del problema es que casi ninguna empresa mide sus indicadores financieros, y no tiene claridad real sobre el estado de su negocio. Vende más, pero con márgenes estrechos, poca liquidez y clientes que pagan tarde, y al final del año el beneficio no aparece.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              En este contexto, el Diagnóstico de Claridad Financiera se convierte en la herramienta clave para detectar a tiempo si tu empresa está en esa zona de "crecer sin ganar dinero", identificar dónde se le va el margen y la caja, y trazar una hoja de ruta concreta para evitar acabar en pérdidas o en concurso.
+              En este contexto, el Diagnóstico de Claridad Financiera se convierte en la herramienta clave para detectar a tiempo si tu empresa está en esa zona de "crecer sin ganar dinero", identificar dónde se le va el margen y la caja, y trazar una hoja de ruta concreta para mejorar la rentabilidad y la caja.
             </p>
           </div>
           <motion.div variants={fadeUp} className="lg:col-span-2">
@@ -287,8 +295,8 @@ function WhatIsDiagnosisSection() {
             </p>
             <div className="space-y-4">
               {[
-                { icon: FileBarChart, text: "43 Ratios Financieros Analizados — Evaluamos cada aspecto de tu negocio" },
-                { icon: BarChart3, text: "8 KPIs Críticos — Los indicadores que realmente importan" },
+                { icon: FileBarChart, text: "Más de 40 indicadores financieros analizados — Evaluamos cada aspecto de tu negocio" },
+                { icon: BarChart3, text: "8 indicadores críticos — Los que realmente importan para decidir" },
                 { icon: Monitor, text: "Análisis Sectorial Comparativo — Cómo estás vs. tus competidores" },
                 { icon: Users, text: "Sesión Estratégica con Director Financiero Senior — 45 minutos de trabajo directo" },
                 { icon: Clock, text: "Entrega en 48 Horas — Rapidez sin sacrificar profundidad" },
@@ -298,6 +306,12 @@ function WhatIsDiagnosisSection() {
                   <p className="text-gray-700">{item.text}</p>
                 </motion.div>
               ))}
+            </div>
+            <div className="bg-[#FAF8F4] border-l-4 border-[#C9A84C] p-6">
+              <h3 className="text-lg font-bold text-[#C9A84C] mb-2">Para quién es</h3>
+              <p className="text-gray-700 leading-relaxed">
+                {SEO.diagnostico.para_quien}
+              </p>
             </div>
             <div className="pt-4 border-t border-gray-200">
               <p className="text-lg text-gray-700 italic">
@@ -324,7 +338,7 @@ function WhyIsImportantSection() {
           <h2 className="text-3xl sm:text-4xl font-bold text-[#C9A84C] mb-4" style={{ fontFamily: "'DM Sans', sans-serif" }}>
             ¿Por Qué es Tan Importante?
           </h2>
-          <p className="text-lg text-gray-600">Evita convertirte en una estadística</p>
+          <p className="text-lg text-gray-600">Lo que no se mide no se puede corregir</p>
         </motion.div>
         <div className="space-y-12">
           <motion.div variants={fadeUp} className="bg-white p-8">
@@ -350,9 +364,9 @@ function WhyIsImportantSection() {
             <p className="mb-6">El Diagnóstico de Claridad Financiera se convierte en la herramienta clave para:</p>
             <div className="space-y-3">
               {[
-                "Detectar a tiempo si tu empresa está en esa zona de riesgo",
+                "Detectar a tiempo si tu empresa está creciendo sin ganar dinero",
                 "Identificar exactamente dónde se te va el margen y la caja",
-                "Trazar una hoja de ruta concreta para evitar acabar en pérdidas o concurso",
+                "Trazar una hoja de ruta concreta para mejorar la rentabilidad y la caja",
                 "Tomar decisiones basadas en datos reales, no en intuición",
               ].map((item, i) => (
                 <motion.div key={i} variants={fadeUp} className="flex gap-3 items-start">
@@ -362,7 +376,7 @@ function WhyIsImportantSection() {
               ))}
             </div>
             <p className="mt-8 text-lg italic">
-              "La diferencia entre una empresa que prospera y una que quiebra no es la suerte — es la claridad financiera."
+              "Las empresas que deciden con sus números a la vista no dependen de la suerte."
             </p>
           </motion.div>
         </div>
@@ -381,7 +395,7 @@ function KeyQuestionsSection() {
           <h2 className="text-3xl sm:text-4xl font-bold text-[#C9A84C] mb-4" style={{ fontFamily: "'DM Sans', sans-serif" }}>
             Las Preguntas que Toda Empresa Debe Hacerse
           </h2>
-          <p className="text-lg text-gray-600">Si no puedes responder estas preguntas, tu negocio está en riesgo</p>
+          <p className="text-lg text-gray-600">Si alguna no tiene una cifra clara, el diagnóstico te la da</p>
         </motion.div>
         <div className="grid md:grid-cols-3 gap-8">
           {/* Category 1 */}
@@ -511,7 +525,7 @@ function ProblemsSection() {
           <h2 className="text-3xl sm:text-4xl font-bold text-[#C9A84C] mb-4" style={{ fontFamily: "'DM Sans', sans-serif" }}>
             Los Problemas Financieros que Destruyen Pymes
           </h2>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto">El diagnóstico detecta y cuantifica cada uno con los datos reales de su empresa</p>
+          <p className="text-lg text-gray-600 max-w-3xl mx-auto">El diagnóstico detecta y cuantifica cada uno con los datos reales de tu empresa</p>
         </motion.div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {sixProblems.map((p) => (
@@ -621,7 +635,7 @@ function BenefitsSection() {
                 "Crecer sin ganar dinero",
                 "Falta de liquidez cuando más la necesitas",
                 "Que el banco cierre el grifo",
-                "Terminar en concurso de acreedores",
+                "Descubrir un problema de caja cuando ya no hay margen para reaccionar",
               ].map((item, i) => (
                 <motion.div key={i} variants={fadeUp} className="flex gap-3 items-start">
                   <XCircle className="w-5 h-5 text-red-500 flex-shrink-0 mt-0.5" />
@@ -677,7 +691,7 @@ function AnalysisSection() {
         <motion.div variants={fadeUp} className="text-center mb-16">
           <p className="text-[#C9A84C] font-semibold text-sm tracking-widest uppercase mb-3">Metodología</p>
           <h2 className="text-3xl sm:text-4xl font-bold text-[#C9A84C] mb-4" style={{ fontFamily: "'DM Sans', sans-serif" }}>
-            Los 6 Bloques del Análisis
+            Las 6 Áreas de Análisis
           </h2>
         </motion.div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -704,7 +718,7 @@ function DeliverablesSection() {
         <motion.div variants={fadeUp} className="text-center mb-16">
           <p className="text-[#C9A84C] font-semibold text-sm tracking-widest uppercase mb-3">Entregables</p>
           <h2 className="text-3xl sm:text-4xl font-bold text-[#C9A84C] mb-4" style={{ fontFamily: "'DM Sans', sans-serif" }}>
-            Lo que Recibe con el Diagnóstico
+            Lo que Recibes con el Diagnóstico
           </h2>
           <p className="text-lg text-gray-600">Dos entregables completos en 48 horas.</p>
         </motion.div>
@@ -737,7 +751,7 @@ function DeliverablesSection() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#C9A84C] font-bold mt-0.5">•</span>
-                <span>Indicadores Financieros: el detalle técnico completo con 43 indicadores financieros de tu negocio con referencia y estado.</span>
+                <span>Indicadores Financieros: el detalle técnico completo con más de 40 indicadores financieros de tu negocio con referencia y estado.</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#C9A84C] font-bold mt-0.5">•</span>
@@ -789,13 +803,13 @@ const steps = [
   {
     num: "01",
     title: "Formulario y archivos",
-    desc: "Adjunte el Balance, PyG, Plantilla de Costes Fijos y Variables y el Detalle de Deuda para completar el análisis.",
+    desc: "Adjunta el Balance, la Cuenta de PyG, la plantilla de costes fijos y variables y el detalle de deuda para completar el análisis.",
     icon: Upload,
   },
   {
     num: "02",
     title: "Informe en 48 horas",
-    desc: "Reciba por email su informe interactivo, el PDF de diagnóstico y el PDF financiero junto con su cita para la videollamada.",
+    desc: "Recibe por email tu informe interactivo, el PDF de diagnóstico y el PDF financiero, junto con tu cita para la videollamada.",
     icon: Clock,
   },
   {
@@ -964,7 +978,8 @@ function PricingSection() {
         <motion.div variants={fadeUp} className="mt-12 bg-[#FBF5E6] border-l-4 border-[#C9A84C] p-8">
           <p className="text-gray-800">
             Una auditoría financiera básica para pyme cuesta entre <strong>3.000 € y 6.000 €</strong>. <br className="hidden sm:block" />
-            El Diagnóstico cubre 43 ratios, análisis sectorial y sesión con Director Financiero Senior en <strong>48 horas — desde 297 €</strong>. La puerta correcta antes de cualquier compromiso mayor.
+            El Diagnóstico cubre más de 40 indicadores financieros, comparación con tu sector y sesión con un Director Financiero senior en <strong>48 horas, por 297 € + IVA</strong>. El primer paso antes de cualquier compromiso mayor. <br className="hidden sm:block" />
+            Y si después contratas la Dirección Financiera Mensual®, el Diagnóstico queda incluido.
           </p>
         </motion.div>
       </AnimatedSection>
@@ -1056,40 +1071,7 @@ function AboutMiguelSection() {
 }
 
 // ─── FAQ ───
-const faqItems = [
-  {
-    q: "¿Qué documentos necesito para el diagnóstico?",
-    a: "Balance de Situación + Cuenta de PyG de los 2 últimos ejercicios cerrados (desglose mínimo 3 dígitos PGC), más una plantilla de costes y deuda que te facilitamos. Si usas Sage, A3, Holded, ContaSOL u otro ERP, puedes exportarlos directamente desde ahí — o pedirle a tu gestoría que te los envíe.",
-  },
-  {
-    q: "¿En cuánto tiempo recibo el informe?",
-    a: "2 días hábiles desde que te confirmamos por email que la documentación está completa y correcta. Ese email es el punto de partida oficial. Recibirás el informe junto con el enlace para reservar la videollamada en el horario que mejor te venga.",
-  },
-  {
-    q: "¿Qué pasa en la sesión de 45 minutos?",
-    a: "Es una videollamada con Miguel Ángel donde revisamos juntos el informe: los hallazgos más relevantes, el plan de acción priorizado a 30/60/90 días, y tus preguntas. No es una presentación — es una sesión de trabajo estratégico sobre los datos reales de tu empresa.",
-  },
-  {
-    q: "¿Mis datos son confidenciales?",
-    a: "Sí. Estamos sujetos a RGPD y al deber de confidencialidad durante la vigencia del contrato y 5 años posteriores. Los datos no se comparten con terceros ni se usan para otros fines.",
-  },
-  {
-    q: "¿Cuál es la diferencia entre esto y lo que hace mi gestoría?",
-    a: "Tu gestoría registra y declara. El Diagnóstico de Claridad Financiera interpreta: cuantifica los riesgos, detecta dónde se va el margen, compara con benchmarks sectoriales y propone acciones concretas. Es análisis financiero estratégico, no contabilidad fiscal.",
-  },
-  {
-    q: "¿El diagnóstico es solo para empresas con problemas?",
-    a: "No. El 60% de empresas que hacen el diagnóstico están en crecimiento — y descubren que su crecimiento consume más caja de la que genera, o que su margen real es la mitad de lo que creían. La claridad financiera es igual de valiosa cuando las cosas van bien: te permite crecer de forma sostenible.",
-  },
-  {
-    q: "¿Sirve si mi contabilidad no está del todo ordenada?",
-    a: "El análisis requiere Balance de Situación y Cuenta de PyG de los 2 últimos ejercicios cerrados, con desglose mínimo de 3 dígitos PGC. Sin ese nivel de detalle, el diagnóstico no puede realizarse. Si tienes dudas sobre si tu documentación cumple los requisitos, consúltanos antes de contratar — te lo confirmamos en el momento.",
-  },
-  {
-    q: "¿Cuál es la diferencia entre los tres planes?",
-    a: "El Diagnóstico Único (297 € + IVA) es un análisis puntual. El Plan Semestral (247 €/diagnóstico) incluye dos diagnósticos al año — uno por semestre. El Plan Trimestral (197 €/diagnóstico) incluye cuatro — uno por trimestre. Los tres incluyen exactamente lo mismo: informe completo HTML + PDF y sesión estratégica de 45 min.",
-  },
-];
+const faqItems = SEO.diagnostico.faq;
 
 function FAQSection() {
   const [open, setOpen] = useState<number | null>(null);
@@ -1240,9 +1222,8 @@ function Footer() {
 export default function Home() {
   useEffect(() => {
     setPageSEO({
-      title: "Diagnóstico de Claridad Financiera® | L&C CFO®",
-      description:
-        "Diagnóstico de Claridad Financiera® para tu PYME: más de 40 indicadores y un informe en 48 horas, con una sesión de 45 minutos con un director financiero senior.",
+      title: SEO_DIAGNOSTICO.title,
+      description: SEO_DIAGNOSTICO.description,
       canonical: "https://lccfo.es/diagnostico-financiero-pyme",
     });
   }, []);
@@ -1257,6 +1238,8 @@ export default function Home() {
       <ProblemsSection />
       {/* BLOQUE 2 — EL DIAGNÓSTICO */}
       <WhatIsDiagnosisSection />
+      {/* QUIÉN LO HACE — justo después de explicar qué es */}
+      <AboutMiguelSection />
       <WhyIsImportantSection />
       <KeyQuestionsSection />
       <WhatDiagnosisDoes />
@@ -1266,8 +1249,6 @@ export default function Home() {
       <DeliverablesSection />
       {/* BLOQUE 4 — CÓMO FUNCIONA */}
       <ProcessSection />
-      {/* BLOQUE 5 — QUIÉN LO HACE */}
-      <AboutMiguelSection />
       {/* BLOQUE 6 — PLANES */}
       <PricingSection />
       {/* BLOQUE 7 — CIERRE */}

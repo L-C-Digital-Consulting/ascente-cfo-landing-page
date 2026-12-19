@@ -1,5 +1,5 @@
 [build]
-  command = "pnpm install && vite build"
+  command = "pnpm install && vite build && node scripts/prerender-seo.mjs"
   publish = "dist/public"
 
 [build.environment]
