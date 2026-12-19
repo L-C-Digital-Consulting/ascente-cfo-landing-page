@@ -75,12 +75,17 @@ const SECTORES: Array<{ id: SectorId | null; label: string; href: string | null 
   { id: "servicios-profesionales", label: "Servicios profesionales", href: "/direccion-financiera-servicios-profesionales" },
 ];
 
+// Hostelería lleva el logo de la marca sectorial L&C | RESTAURACIÓN® (Miguel, 19/12/2026);
+// los demás sectores, el de L&C CFO®. Trazo blanco porque barra y pie son oscuros.
+const LOGO_RESTAURACION = { src: "/logo-restauracion-blanco.png", alt: "L&C Restauración®" };
+
 // ─── NAVBAR ───
 interface SectorNavbarProps {
   waLink: string;
+  currentSector?: SectorId;
 }
 
-export function SectorNavbar({ waLink }: SectorNavbarProps) {
+export function SectorNavbar({ waLink, currentSector }: SectorNavbarProps) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [sectoresOpen, setSectoresOpen] = useState(false);
@@ -115,11 +120,19 @@ export function SectorNavbar({ waLink }: SectorNavbarProps) {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
         <a href="/">
-          <img
-            src="/logo-lc-negro.png"
-            alt="L&C CFO®"
-            className="h-14 w-auto object-contain mix-blend-screen"
-          />
+          {currentSector === "hosteleria" ? (
+            <img
+              src={LOGO_RESTAURACION.src}
+              alt={LOGO_RESTAURACION.alt}
+              className="h-5 xl:h-8 w-auto object-contain flex-shrink-0"
+            />
+          ) : (
+            <img
+              src="/logo-lc-negro.png"
+              alt="L&C CFO®"
+              className="h-14 w-auto object-contain mix-blend-screen"
+            />
+          )}
         </a>
         <div className="hidden md:flex items-center gap-8 text-sm text-white/80">
           <a href="/" className="hover:text-white transition-colors">
@@ -516,11 +529,19 @@ export function SectorFooter({ waLink, currentSector }: SectorFooterProps) {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-5 gap-8 mb-8">
           <div className="md:col-span-2">
-            <img
-              src="/logo-lc-negro.png"
-              alt="L&C CFO®"
-              className="h-20 w-auto object-contain mb-3 mix-blend-screen"
-            />
+            {currentSector === "hosteleria" ? (
+              <img
+                src={LOGO_RESTAURACION.src}
+                alt={LOGO_RESTAURACION.alt}
+                className="h-8 md:h-10 w-auto object-contain mb-3 flex-shrink-0"
+              />
+            ) : (
+              <img
+                src="/logo-lc-negro.png"
+                alt="L&C CFO®"
+                className="h-20 w-auto object-contain mb-3 mix-blend-screen"
+              />
+            )}
             <p className="text-sm">Dirección Financiera Externa Lean & Connected</p>
           </div>
           <div>

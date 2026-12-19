@@ -625,7 +625,7 @@ export default function HosteleriaHome() {
 
   return (
     <div className="min-h-screen">
-      <SectorNavbar waLink={WA_HOSTELERIA} />
+      <SectorNavbar waLink={WA_HOSTELERIA} currentSector="hosteleria" />
       <HeroSection />
       <ProblemaSection />
       <ExcelCajaSection
