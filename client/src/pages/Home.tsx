@@ -864,9 +864,9 @@ function PricingSection() {
             <h3 className="text-xl font-bold text-[#C9A84C] mb-2">Diagnóstico Único</h3>
             <p className="text-sm text-gray-600 mb-6">Perfecto para una evaluación puntual</p>
             <div className="mb-8">
-              <span className="text-4xl font-bold text-[#C9A84C]">447€</span>
+              <span className="text-4xl font-bold text-[#C9A84C]">297€</span>
               <span className="text-gray-600 ml-2">+ IVA</span>
-              <p className="text-xs text-gray-500 mt-1">por diagnóstico</p>
+              <p className="text-xs text-gray-500 mt-1">por diagnóstico · 359,37 € IVA incluido</p>
             </div>
             <ul className="space-y-4 mb-8 flex-1">
               <li className="flex items-start gap-2 text-sm text-gray-700">
@@ -900,7 +900,7 @@ function PricingSection() {
             <h3 className="text-xl font-bold text-[#C9A84C] mb-2">Plan Semestral</h3>
             <p className="text-sm text-gray-600 mb-6">Monitoreo continuo de tu salud financiera</p>
             <div className="mb-8">
-              <span className="text-4xl font-bold text-[#C9A84C]">347€</span>
+              <span className="text-4xl font-bold text-[#C9A84C]">247€</span>
               <span className="text-gray-600 ml-2">+ IVA</span>
               <p className="text-xs text-gray-500 mt-1">por diagnóstico · 2 diagnósticos/año</p>
             </div>
@@ -933,7 +933,7 @@ function PricingSection() {
             <h3 className="text-xl font-bold mb-2">Plan Trimestral</h3>
             <p className="text-sm text-white/80 mb-6">Máximo control y optimización financiera</p>
             <div className="mb-8">
-              <span className="text-4xl font-bold text-[#C9A84C]">267€</span>
+              <span className="text-4xl font-bold text-[#C9A84C]">197€</span>
               <span className="text-white/80 ml-2">+ IVA</span>
               <p className="text-xs text-white/60 mt-1">por diagnóstico · 4 diagnósticos/año</p>
             </div>
@@ -964,7 +964,7 @@ function PricingSection() {
         <motion.div variants={fadeUp} className="mt-12 bg-[#FBF5E6] border-l-4 border-[#C9A84C] p-8">
           <p className="text-gray-800">
             Una auditoría financiera básica para pyme cuesta entre <strong>3.000 € y 6.000 €</strong>. <br className="hidden sm:block" />
-            El Diagnóstico cubre 43 ratios, análisis sectorial y sesión con Director Financiero Senior en <strong>48 horas — desde 447 €</strong>. La puerta correcta antes de cualquier compromiso mayor.
+            El Diagnóstico cubre 43 ratios, análisis sectorial y sesión con Director Financiero Senior en <strong>48 horas — desde 297 €</strong>. La puerta correcta antes de cualquier compromiso mayor.
           </p>
         </motion.div>
       </AnimatedSection>
@@ -1087,7 +1087,7 @@ const faqItems = [
   },
   {
     q: "¿Cuál es la diferencia entre los tres planes?",
-    a: "El Diagnóstico Único (447 €) es un análisis puntual. El Plan Semestral (347 €/diagnóstico) incluye dos diagnósticos al año — uno por semestre. El Plan Trimestral (267 €/diagnóstico) incluye cuatro — uno por trimestre. Los tres incluyen exactamente lo mismo: informe completo HTML + PDF y sesión estratégica de 45 min.",
+    a: "El Diagnóstico Único (297 € + IVA) es un análisis puntual. El Plan Semestral (247 €/diagnóstico) incluye dos diagnósticos al año — uno por semestre. El Plan Trimestral (197 €/diagnóstico) incluye cuatro — uno por trimestre. Los tres incluyen exactamente lo mismo: informe completo HTML + PDF y sesión estratégica de 45 min.",
   },
 ];
 
