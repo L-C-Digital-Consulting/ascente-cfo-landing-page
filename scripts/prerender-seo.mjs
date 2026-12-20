@@ -16,6 +16,7 @@ import { fileURLToPath } from "node:url";
 const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
 const salida = join(raiz, "dist", "public");
 const SEO = JSON.parse(readFileSync(join(raiz, "client/src/seo/paginas.json"), "utf8"));
+const { articulos: ARTICULOS } = JSON.parse(readFileSync(join(raiz, "client/src/seo/articulos.json"), "utf8"));
 const plantilla = readFileSync(join(salida, "index.html"), "utf8");
 const BASE = SEO.empresa.url.replace(/\/$/, "");
 
@@ -91,11 +92,41 @@ function datosEstructurados(pagina) {
       })),
     });
   }
+  if (pagina.articulo) {
+    grafo.push({
+      "@type": "Article",
+      "@id": `${url(pagina.ruta)}#articulo`,
+      headline: pagina.h1,
+      description: pagina.description,
+      datePublished: pagina.fecha,
+      dateModified: pagina.fecha,
+      inLanguage: "es-ES",
+      mainEntityOfPage: url(pagina.ruta),
+      author: { "@type": "Person", name: e.director, jobTitle: "Director Financiero", worksFor: { "@id": `${BASE}/#empresa` } },
+      publisher: { "@id": `${BASE}/#empresa` },
+      about: { "@id": `${BASE}/diagnostico-financiero-pyme#servicio` },
+    });
+  }
   return jsonld({ "@context": "https://schema.org", "@graph": grafo });
 }
 
+function cuerpoArticulo(a) {
+  let h = `<p><strong>${esc(a.resumen)}</strong></p><p>${esc(e.director)}, Director Financiero · ${esc(e.nombre)}</p>`;
+  for (const s of a.secciones) {
+    h += `<h2>${esc(s.h2)}</h2>`;
+    for (const p of s.p ?? []) h += `<p>${esc(p)}</p>`;
+    if (s.lista) h += `<ul>${s.lista.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`;
+    if (s.tabla)
+      h += `<table><thead><tr>${s.tabla.cabecera.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${s.tabla.filas
+        .map((f) => `<tr>${f.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`)
+        .join("")}</tbody></table>`;
+  }
+  h += `<p><a href="/diagnostico-financiero-pyme">Diagnóstico de Claridad Financiera®: 297 € + IVA</a></p>`;
+  return h;
+}
+
 function contenidoEstatico(pagina) {
-  const enlaces = SEO.paginas
+  const enlaces = [...SEO.paginas, ...ARTICULOS]
     .map((p) => `<li><a href="${p.ruta}">${esc(p.h1)}</a></li>`)
     .join("");
   let cuerpo = `<h1>${esc(pagina.h1)}</h1><p>${esc(pagina.description)}</p>`;
@@ -109,6 +140,7 @@ function contenidoEstatico(pagina) {
       .map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`)
       .join("")}`;
   }
+  if (pagina.articulo) cuerpo = `<h1>${esc(pagina.h1)}</h1>${cuerpoArticulo(pagina)}`;
   return `<main>${cuerpo}<nav aria-label="Páginas"><ul>${enlaces}</ul></nav><p>${esc(e.razon_social)} · NIF ${esc(e.nif)} · ${esc(e.direccion.ciudad)}, España</p></main>`;
 }
 
@@ -128,7 +160,8 @@ function htmlDePagina(pagina) {
   return h;
 }
 
-for (const pagina of SEO.paginas) {
+const todas = [...SEO.paginas, ...ARTICULOS.map((a) => ({ ...a, articulo: true }))];
+for (const pagina of todas) {
   // Netlify sirve /ruta desde ruta.html sin redirigir a /ruta/ (el canonical va sin barra final).
   const destino = pagina.ruta === "/" ? join(salida, "index.html") : join(salida, `${pagina.ruta.slice(1)}.html`);
   mkdirSync(dirname(destino), { recursive: true });

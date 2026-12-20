@@ -16,6 +16,7 @@ import AvisoLegal from "./pages/AvisoLegal";
 import Cookies from "./pages/Cookies";
 import Condiciones from "./pages/Condiciones";
 import Gracias from "./pages/Gracias";
+import Articulo from "./pages/Articulo";
 
 
 function Router() {
@@ -32,6 +33,7 @@ function Router() {
       <Route path={"/cookies"} component={Cookies} />
       <Route path={"/condiciones"} component={Condiciones} />
       <Route path={"/gracias"} component={Gracias} />
+      <Route path={"/guias/:slug"} component={Articulo} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />

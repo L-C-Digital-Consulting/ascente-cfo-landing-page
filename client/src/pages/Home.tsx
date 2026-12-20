@@ -11,6 +11,7 @@ import { useEffect, useRef, useState } from "react";
 import { setPageSEO } from "@/lib/utils";
 import SEO from "@/seo/paginas.json";
 import { enlaceTally } from "@/lib/conversiones";
+import { ARTICULOS } from "@/pages/Articulo";
 import { motion, useInView } from "framer-motion";
 import {
   FileText,
@@ -1189,6 +1190,12 @@ function Footer() {
               <li><a href="/diagnostico-financiero-pyme" className="hover:text-white transition-colors">Diagnóstico de Claridad Financiera®</a></li>
               <li><a href="/direccion-financiera-mensual" className="hover:text-white transition-colors">Dirección Financiera Mensual®</a></li>
               <li><a href="/#servicios" className="hover:text-white transition-colors">Todos los servicios</a></li>
+            </ul>
+            <h4 className="text-white font-semibold mt-6 mb-4">Guías</h4>
+            <ul className="space-y-2 text-sm">
+              {ARTICULOS.map((a) => (
+                <li key={a.ruta}><a href={a.ruta} className="hover:text-white transition-colors">{a.h1}</a></li>
+              ))}
             </ul>
           </div>
           <div>

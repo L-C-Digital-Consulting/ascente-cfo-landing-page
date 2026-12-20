@@ -1,0 +1,192 @@
+{
+  "articulos": [
+    {
+      "ruta": "/guias/cuanto-cuesta-diagnostico-financiero-pyme",
+      "title": "¿Cuánto cuesta un diagnóstico financiero para una pyme? | L&C CFO®",
+      "description": "Qué precios hay en España para un diagnóstico financiero de pyme, de los gratuitos a los proyectos de consultoría, qué debe incluir y qué preguntar antes de pagar.",
+      "h1": "¿Cuánto cuesta un diagnóstico financiero para una pyme?",
+      "fecha": "2026-12-20",
+      "resumen": "En España hay tres tipos de diagnóstico financiero: los gratuitos, que suelen ser una primera reunión comercial; los de precio cerrado, que en los anuncios que hemos revisado van de unos 200 a unos 500 €; y los proyectos de consultoría a medida, que se presupuestan por horas. El Diagnóstico de Claridad Financiera® de L&C CFO cuesta 297 € + IVA (359,37 € IVA incluido).",
+      "secciones": [
+        {
+          "h2": "Los tres tipos de diagnóstico que vas a encontrar",
+          "lista": [
+            "Gratuito: una primera conversación o un cuestionario online. Sirve para conocer al asesor, pero el análisis suele ser general porque su objetivo es presentarte un servicio.",
+            "De precio cerrado: alguien analiza las cuentas reales de tu empresa y te entrega un informe. Los que hemos visto anunciados en diciembre de 2026 iban de unos 200 a unos 500 €, según lo que incluyen.",
+            "Proyecto de consultoría a medida: un trabajo más amplio (reestructuración, plan de viabilidad, búsqueda de financiación) presupuestado por horas o por proyecto. Su precio depende del alcance y suele ser bastante mayor."
+          ]
+        },
+        {
+          "h2": "Qué hace que un diagnóstico cueste más o menos",
+          "p": [
+            "Dos diagnósticos con el mismo nombre pueden ser trabajos muy distintos. Antes de comparar precios, compara qué recibes."
+          ],
+          "lista": [
+            "Quién lo hace: una herramienta automática o un profesional financiero con experiencia.",
+            "Qué datos analiza: solo las cuentas anuales o también el detalle contable de los dos últimos ejercicios.",
+            "Si te compara con empresas de tu sector o solo mira tus cifras.",
+            "Si incluye una sesión para explicarte los resultados o solo recibes un documento.",
+            "Si termina en prioridades concretas para los próximos meses o en una lista de datos.",
+            "El plazo de entrega."
+          ]
+        },
+        {
+          "h2": "Qué debería incluir como mínimo",
+          "lista": [
+            "Rentabilidad real: cuánto deja cada euro que facturas una vez pagados los costes.",
+            "Caja: cuánto tardas en cobrar y en pagar, y si el negocio genera dinero o lo consume.",
+            "Deuda: cuánta tienes y si tu empresa puede devolverla con lo que genera.",
+            "Comparación con la media de tu sector.",
+            "Prioridades concretas, ordenadas por impacto.",
+            "Una conversación con quien ha hecho el análisis para resolver tus dudas."
+          ]
+        },
+        {
+          "h2": "Lo que un diagnóstico financiero no es",
+          "p": [
+            "No es una auditoría de cuentas: no emite una opinión sobre si tus cuentas reflejan fielmente la situación de la empresa ni sustituye a la auditoría que la ley exige a algunas sociedades. Tampoco es contabilidad ni asesoría fiscal. Es un análisis de gestión: dónde está tu empresa y qué conviene hacer."
+          ]
+        },
+        {
+          "h2": "Seis preguntas antes de pagar",
+          "lista": [
+            "¿Quién analiza mis números, una persona o una herramienta?",
+            "¿Qué documentación necesitáis y en qué formato?",
+            "¿Qué recibo exactamente y en cuánto tiempo?",
+            "¿Hay una sesión para explicarme los resultados?",
+            "¿Qué pasa si después no quiero contratar nada más?",
+            "¿Cómo tratáis la confidencialidad de mis datos?"
+          ]
+        },
+        {
+          "h2": "Cuánto cuesta el Diagnóstico de Claridad Financiera®",
+          "p": [
+            "297 € + IVA (359,37 € IVA incluido). Analizamos el Balance y la Cuenta de Pérdidas y Ganancias de tus dos últimos ejercicios con más de 40 indicadores financieros, te comparamos con la media de tu sector y recibes en 48 horas un informe con un plan de acción a 30, 60 y 90 días. Después lo revisas en una sesión de 45 minutos con Miguel Ángel López Sainz, Director Financiero con más de 15 años en el puesto.",
+            "Si quieres repetirlo para seguir tu evolución, el Plan Semestral sale a 247 € + IVA por diagnóstico y el Plan Anual a 197 € + IVA por diagnóstico. Y si después contratas la Dirección Financiera Mensual®, el Diagnóstico queda incluido."
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": "/guias/como-saber-si-mi-empresa-gana-dinero",
+      "title": "Cómo saber si tu empresa gana dinero de verdad: 6 comprobaciones | L&C CFO®",
+      "description": "Facturar más no siempre es ganar más. Seis comprobaciones para saber si tu empresa es rentable: margen, sueldo del dueño, caja, cobros y pagos, deuda y comparación con tu sector.",
+      "h1": "¿Cómo saber si tu empresa gana dinero de verdad?",
+      "fecha": "2026-12-20",
+      "resumen": "El beneficio de la cuenta de resultados no basta para saber si tu empresa gana dinero. Hay que mirar seis cosas: el margen de lo que vendes, si tu propio sueldo está incluido, si el beneficio se convierte en caja, cuánto tardas en cobrar y en pagar, si la deuda es asumible y cómo estás frente a tu sector.",
+      "secciones": [
+        {
+          "h2": "Por qué el beneficio no lo dice todo",
+          "p": [
+            "Una empresa puede tener beneficio y no tener dinero en el banco: los clientes pagan tarde, hay mucho stock o se han hecho inversiones. Y al revés, puede tener caja porque ha pedido un préstamo, no porque el negocio la genere. Por eso conviene mirar varias cifras a la vez."
+          ]
+        },
+        {
+          "h2": "1. Mira el margen, no la facturación",
+          "p": [
+            "El margen bruto es lo que queda de cada venta después de pagar lo que cuesta directamente producirla: materiales, mercancía, mano de obra directa o subcontratas. Calcúlalo, si puedes, por línea de negocio, por servicio o por cliente.",
+            "Si cada venta deja poco margen, vender más no arregla el problema: lo hace más grande, porque necesitas más estructura y más caja para atender esas ventas."
+          ]
+        },
+        {
+          "h2": "2. Incluye tu propio sueldo",
+          "p": [
+            "En muchas pymes el dueño trabaja a jornada completa con un sueldo bajo o sin sueldo. Si es tu caso, el beneficio está inflado. Réstale lo que costaría pagar a una persona para hacer tu trabajo: lo que queda es lo que gana realmente la empresa."
+          ]
+        },
+        {
+          "h2": "3. Compara el beneficio con la caja",
+          "p": [
+            "Pon en paralelo el beneficio de los últimos años y lo que ha pasado con tu saldo en el banco y con tu deuda. Si hay beneficio todos los años pero la caja no crece y la deuda sí, el dinero se está quedando por el camino: en cobros pendientes, en stock o en inversiones."
+          ]
+        },
+        {
+          "h2": "4. Revisa cuánto tardas en cobrar y en pagar",
+          "p": [
+            "El periodo medio de cobro se calcula de forma aproximada así: saldo de clientes dividido entre las ventas del año y multiplicado por 365. El de pago, igual con el saldo de proveedores y las compras.",
+            "Si cobras a 75 días y pagas a 30, estás financiando a tus clientes con tu propio dinero. Cuanto más creces, más caja necesitas."
+          ]
+        },
+        {
+          "h2": "5. Comprueba si la deuda es asumible",
+          "p": [
+            "Una referencia habitual es dividir la deuda financiera neta (préstamos y pólizas menos la caja) entre el EBITDA, que es el resultado antes de intereses, impuestos y amortizaciones. Indica cuántos años de resultado harían falta para devolver la deuda.",
+            "Como orientación general, cuando esa cifra pasa de 3 o 4 veces los bancos empiezan a mirarla con más cuidado. Lo importante es la tendencia: si sube año tras año, conviene revisarlo antes de pedir más financiación."
+          ]
+        },
+        {
+          "h2": "6. Compárate con tu sector",
+          "p": [
+            "Un margen del 8 % puede ser bueno en un sector y flojo en otro. El Banco de España publica ratios sectoriales de las sociedades no financieras a partir de su Central de Balances, y sirven para saber si tus cifras están por encima o por debajo de las empresas parecidas a la tuya."
+          ]
+        },
+        {
+          "h2": "Si alguna respuesta no está clara",
+          "p": [
+            "Estas seis comprobaciones son las que hacemos en el Diagnóstico de Claridad Financiera®, junto con más de 40 indicadores financieros y la comparación con tu sector. Lo recibes en 48 horas por 297 € + IVA y lo revisas en una sesión de 45 minutos con un Director Financiero senior."
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": "/guias/diagnostico-financiero-gratuito-o-de-pago",
+      "title": "Diagnóstico financiero gratuito o de pago: qué recibes en cada uno | L&C CFO®",
+      "description": "Diferencias entre un diagnóstico financiero gratuito y uno de pago para pymes: quién lo hace, qué analiza, qué te llevas y cuándo te conviene cada uno.",
+      "h1": "Diagnóstico financiero gratuito o de pago: qué recibes en cada uno",
+      "fecha": "2026-12-20",
+      "resumen": "Un diagnóstico financiero gratuito suele ser una primera conversación o un cuestionario para conocer al asesor. Uno de pago analiza las cuentas reales de tu empresa y te entrega un informe con recomendaciones. Los dos son útiles, pero para cosas distintas.",
+      "secciones": [
+        {
+          "h2": "Qué suele ser un diagnóstico gratuito",
+          "p": [
+            "Normalmente es una reunión de 30 a 60 minutos o un cuestionario online. Te hacen preguntas sobre tu empresa, te dan una primera impresión y te explican cómo podrían ayudarte. Es una forma razonable de conocer a un asesor antes de contratarlo.",
+            "Su límite es que el análisis suele ser general: no da tiempo a trabajar con tus números en detalle, y el objetivo de la reunión es presentarte un servicio."
+          ]
+        },
+        {
+          "h2": "Qué suele ser un diagnóstico de pago",
+          "p": [
+            "Alguien trabaja con la contabilidad real de tu empresa, normalmente el Balance y la Cuenta de Pérdidas y Ganancias de varios ejercicios. Recibes un informe por escrito con cifras, comparación con tu sector y recomendaciones concretas. La relación es clara: pagas por el análisis, no por escuchar una propuesta."
+          ]
+        },
+        {
+          "h2": "Comparación rápida",
+          "tabla": {
+            "cabecera": ["", "Gratuito", "De pago"],
+            "filas": [
+              ["Formato habitual", "Reunión o cuestionario", "Análisis de tus cuentas e informe escrito"],
+              ["Datos que usa", "Lo que tú cuentas", "Tu contabilidad de los últimos ejercicios"],
+              ["Comparación con tu sector", "Rara vez", "Habitual"],
+              ["Qué te llevas", "Una primera impresión y una propuesta", "Cifras, prioridades y un plan"],
+              ["Para qué sirve", "Conocer al asesor", "Decidir con datos"]
+            ]
+          }
+        },
+        {
+          "h2": "Cuándo te conviene cada uno",
+          "lista": [
+            "Gratuito: si quieres conocer a varios asesores antes de elegir, o si aún no sabes qué tipo de ayuda necesitas.",
+            "De pago: si tienes que tomar una decisión (contratar, invertir, pedir financiación, subir precios) y quieres hacerlo con tus números delante, o si notas que facturas más pero no ves el dinero."
+          ]
+        },
+        {
+          "h2": "Cómo distinguir un buen diagnóstico",
+          "lista": [
+            "Trabaja con tus cuentas reales, no solo con un cuestionario.",
+            "Te dice quién analiza tus datos y qué experiencia tiene.",
+            "Te compara con empresas de tu sector.",
+            "Termina en prioridades concretas y ordenadas.",
+            "Te explica los resultados en una conversación, no solo en un PDF.",
+            "Deja claro que no estás obligado a contratar nada más."
+          ]
+        },
+        {
+          "h2": "El Diagnóstico de Claridad Financiera®",
+          "p": [
+            "Es de pago y precio cerrado: 297 € + IVA. Analizamos las cuentas de tus dos últimos ejercicios con más de 40 indicadores financieros, te comparamos con la media de tu sector y en 48 horas recibes el informe con un plan a 30, 60 y 90 días. Lo revisas en una sesión de 45 minutos con un Director Financiero senior. No implica ningún compromiso posterior; si después contratas la Dirección Financiera Mensual®, el Diagnóstico queda incluido."
+          ]
+        }
+      ]
+    }
+  ]
+}
