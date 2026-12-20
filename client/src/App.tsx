@@ -15,6 +15,7 @@ import Privacidad from "./pages/Privacidad";
 import AvisoLegal from "./pages/AvisoLegal";
 import Cookies from "./pages/Cookies";
 import Condiciones from "./pages/Condiciones";
+import Gracias from "./pages/Gracias";
 
 
 function Router() {
@@ -30,6 +31,7 @@ function Router() {
       <Route path={"/aviso-legal"} component={AvisoLegal} />
       <Route path={"/cookies"} component={Cookies} />
       <Route path={"/condiciones"} component={Condiciones} />
+      <Route path={"/gracias"} component={Gracias} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />

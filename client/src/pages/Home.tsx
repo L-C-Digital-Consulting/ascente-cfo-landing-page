@@ -10,6 +10,7 @@
 import { useEffect, useRef, useState } from "react";
 import { setPageSEO } from "@/lib/utils";
 import SEO from "@/seo/paginas.json";
+import { enlaceTally } from "@/lib/conversiones";
 import { motion, useInView } from "framer-motion";
 import {
   FileText,
@@ -41,7 +42,7 @@ const CTA_BG = "/img/cta-bg.webp";
 const VINTAGE_ACCOUNTING = "/img/vintage-accounting.jpg";
 const CFO_DASHBOARD_PRESENTATION = "/img/cfo-dashboard.webp";
 
-const TALLY_LINK = "https://tally.so/r/ZjGg0z";
+
 const SEO_DIAGNOSTICO = SEO.paginas.find((p) => p.ruta === "/diagnostico-financiero-pyme")!;
 const WHATSAPP_LINK = "https://wa.me/34635580883?text=Hola%2C%20me%20interesa%20el%20Diagn%C3%B3stico%20de%20Claridad%20Financiera%C2%AE%20y%20tengo%20una%20pregunta.";
 const WHATSAPP_LOGO = "/img/whatsapp.png";
@@ -112,7 +113,7 @@ function Navbar() {
             <img src={WHATSAPP_LOGO} alt="WhatsApp" className="w-5 h-5 object-contain" />
           </a>
           <a
-            href={TALLY_LINK}
+            href={enlaceTally()}
             target="_blank"
             rel="noopener noreferrer"
             className="bg-[#C9A84C] hover:bg-[#B8943B] text-[#0A0A0A] font-semibold px-6 py-2 text-sm transition-colors"
@@ -158,7 +159,7 @@ function HeroSection() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href={TALLY_LINK}
+              href={enlaceTally()}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#C9A84C] hover:bg-[#B8943B] text-[#0A0A0A] font-semibold px-8 py-4 text-lg transition-colors"
@@ -897,7 +898,7 @@ function PricingSection() {
               </li>
             </ul>
             <a
-              href={TALLY_LINK}
+              href={enlaceTally()}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full bg-[#C9A84C] hover:bg-[#B8943B] text-[#0A0A0A] font-semibold py-3 text-center transition-colors"
@@ -933,7 +934,7 @@ function PricingSection() {
               </li>
             </ul>
             <a
-              href={TALLY_LINK}
+              href={enlaceTally()}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full bg-[#C9A84C] hover:bg-[#B8943B] text-[#0A0A0A] font-semibold py-3 text-center transition-colors"
@@ -966,7 +967,7 @@ function PricingSection() {
               </li>
             </ul>
             <a
-              href={TALLY_LINK}
+              href={enlaceTally()}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full bg-[#C9A84C] hover:bg-[#B8943B] text-[#0A0A0A] font-semibold py-3 text-center transition-colors"
@@ -1148,7 +1149,7 @@ function CTASection() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href={TALLY_LINK}
+              href={enlaceTally()}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#C9A84C] hover:bg-[#B8943B] text-[#0A0A0A] font-semibold px-10 py-4 text-lg transition-colors"

@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { registrarSolicitud } from "@/lib/conversiones";
 
 const STORAGE_KEY = "lc_cookies_ok";
 
@@ -28,6 +29,7 @@ export default function CookieBanner() {
   const accept = () => {
     localStorage.setItem(STORAGE_KEY, "1");
     updateGAConsent(true);
+    registrarSolicitud();
     setVisible(false);
   };
 
